@@ -37,7 +37,7 @@ Ventaglio uses your location only during an active match on outdoor courts, to m
 
 ### Can I use Ventaglio without an internet connection?
 
-Yes. The only feature that requires internet is the initial login. After signing in, all match tracking works fully offline. Metrics sync between the Watch and iPhone using local Bluetooth connectivity, not the internet.
+Yes. You only need internet to sign in (and to delete your account). After that, matches are recorded with no connection, and the Watch sends the data to your iPhone over a direct link between the two, not over the internet.
 
 ### Does my data go to any server?
 

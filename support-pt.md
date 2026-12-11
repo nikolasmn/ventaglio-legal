@@ -37,7 +37,7 @@ O Ventaglio usa sua localização apenas durante uma partida ativa em quadras ou
 
 ### Posso usar o Ventaglio sem internet?
 
-Sim. A única funcionalidade que requer internet é o login inicial. Depois de logado, todo o tracking de partidas funciona totalmente offline. As métricas sincronizam entre Watch e iPhone via Bluetooth local, não pela internet.
+Sim. Você só precisa de internet para entrar na conta (e para apagá-la). Depois disso, as partidas são registradas sem conexão, e o Watch passa os dados para o iPhone por conexão direta entre os dois, sem usar a internet.
 
 ### Meus dados vão para algum servidor?
 
