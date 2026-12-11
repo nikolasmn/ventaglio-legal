@@ -6,7 +6,7 @@ title: Política de Privacidade
 # Política de Privacidade
 
 **Data de vigência:** 8 de novembro de 2026
-**Última atualização:** 8 de novembro de 2026
+**Última atualização:** 11 de dezembro de 2026
 
 [← Voltar ao início](./) · [Privacy Policy (English)](./privacy)
 
@@ -28,6 +28,7 @@ O Ventaglio é desenvolvido por Nikolas Mesquita do Nascimento, desenvolvedor pe
 | E-mail, nome informado pelo provedor de login, ID da conta | Google Firebase Authentication | Criar e proteger sua conta |
 | Eventos de uso anônimos e informações do aparelho | Google Analytics for Firebase | Entender como o app é usado |
 | Relatórios de falha | Google Firebase Crashlytics | Encontrar e corrigir erros |
+| Visitas ao site ventaglio.app (só números agregados) | Cloudflare Web Analytics | Saber quantas pessoas visitam o site e de onde vêm |
 
 ## 1. Dados que ficam nos seus aparelhos
 
@@ -41,7 +42,7 @@ Nós não temos acesso a nenhum desses dados. Dados de saúde nunca são usados 
 
 ## 2. Dados tratados pelo nosso prestador de serviço
 
-O Ventaglio usa o Google Firebase, fornecido pela Google LLC, para as finalidades abaixo. O Google trata esses dados em nosso nome.
+O Ventaglio usa o Google Firebase, fornecido pela Google LLC, para as finalidades abaixo. O Google trata esses dados em nosso nome. O site ventaglio.app usa a Cloudflare Web Analytics, fornecida pela Cloudflare, Inc., para contar as visitas.
 
 ### Login (Firebase Authentication)
 
@@ -55,8 +56,13 @@ O app registra poucos eventos: concluir o login (e se foi com Google ou Apple), 
 
 Se o app travar ou encontrar certos erros, o Crashlytics recebe um relatório técnico com os detalhes do erro, modelo do aparelho, versão do sistema, versão do app e um identificador da instalação. Relatórios de falha nunca incluem dados de saúde.
 
+### Visitas a este site (Cloudflare Web Analytics)
+
+Quando você abre uma página do ventaglio.app, um pequeno script envia à Cloudflare informações técnicas da visita: a página aberta, o site de onde você veio, o tipo de navegador e de aparelho, o tempo de carregamento da página e o país, estimado a partir do endereço IP. O script não usa cookies nem guarda nada no seu navegador, e a Cloudflare não usa esses dados para identificar ou acompanhar visitantes individuais. Nós vemos apenas números agregados, como total de visitas por página, país e site de origem. Isso vale só para o site: o app não usa a Cloudflare.
+
 Política de privacidade do Google: [https://policies.google.com/privacy](https://policies.google.com/privacy)
 Privacidade no Firebase: [https://firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
+Política de privacidade da Cloudflare: [https://www.cloudflare.com/privacypolicy/](https://www.cloudflare.com/privacypolicy/)
 Política de privacidade da Apple (app Saúde, Sign in with Apple, localização): [https://www.apple.com/legal/privacy/](https://www.apple.com/legal/privacy/)
 
 ## 3. O que não fazemos
@@ -67,7 +73,7 @@ Política de privacidade da Apple (app Saúde, Sign in with Apple, localização
 
 ## 4. Bases legais
 
-Nos termos da LGPD (Lei nº 13.709/2018) e de leis semelhantes, como o GDPR europeu, tratamos seus dados com base em: execução do serviço, quando você cria e usa uma conta; nosso legítimo interesse em manter o app estável e entender como ele é usado, para a análise de uso e os relatórios de falha; e o seu consentimento para o acesso ao app Saúde e à localização, que você concede e pode revogar nas permissões do iOS.
+Nos termos da LGPD (Lei nº 13.709/2018) e de leis semelhantes, como o GDPR europeu, tratamos seus dados com base em: execução do serviço, quando você cria e usa uma conta; nosso legítimo interesse em manter o app estável e entender como ele é usado, para a análise de uso, os relatórios de falha e a contagem de visitas ao site; e o seu consentimento para o acesso ao app Saúde e à localização, que você concede e pode revogar nas permissões do iOS.
 
 ## 5. Por quanto tempo guardamos os dados
 
@@ -77,7 +83,7 @@ Nos termos da LGPD (Lei nº 13.709/2018) e de leis semelhantes, como o GDPR euro
 
 ## 6. Transferência internacional
 
-O Google pode tratar os dados descritos na seção 2 em servidores fora do Brasil, inclusive nos Estados Unidos, com as próprias salvaguardas para transferência internacional de dados.
+O Google e a Cloudflare podem tratar os dados descritos na seção 2 em servidores fora do Brasil, inclusive nos Estados Unidos, com as próprias salvaguardas para transferência internacional de dados.
 
 ## 7. Seus direitos e escolhas
 

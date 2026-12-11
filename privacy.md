@@ -6,7 +6,7 @@ title: Privacy Policy
 # Privacy Policy
 
 **Effective date:** November 8, 2026
-**Last updated:** November 8, 2026
+**Last updated:** December 11, 2026
 
 [← Back to home](./) · [Política de Privacidade (Português)](./privacy-pt)
 
@@ -28,6 +28,7 @@ Ventaglio is developed by Nikolas Mesquita do Nascimento, an individual develope
 | Email, name from your sign-in provider, account ID | Google Firebase Authentication | To create and secure your account |
 | Anonymous usage events and device information | Google Analytics for Firebase | To understand how the app is used |
 | Crash reports | Google Firebase Crashlytics | To find and fix bugs |
+| Visits to the ventaglio.app website (aggregate numbers only) | Cloudflare Web Analytics | To know how many people visit the site and where they come from |
 
 ## 1. Data that stays on your devices
 
@@ -41,7 +42,7 @@ We do not have access to any of this data. Health data is never used for adverti
 
 ## 2. Data processed by our service provider
 
-Ventaglio uses Google Firebase, provided by Google LLC, for the following purposes. Google processes this data on our behalf.
+Ventaglio uses Google Firebase, provided by Google LLC, for the following purposes. Google processes this data on our behalf. The ventaglio.app website uses Cloudflare Web Analytics, provided by Cloudflare, Inc., to count visits.
 
 ### Sign-in (Firebase Authentication)
 
@@ -55,8 +56,13 @@ The app records a small set of events: completing sign-in (and whether it was wi
 
 If the app crashes or hits certain errors, Crashlytics receives a technical report with the error details, device model, operating system version, app version and an installation identifier. Crash reports never include health data.
 
+### Visits to this website (Cloudflare Web Analytics)
+
+When you open a page on ventaglio.app, a small script sends Cloudflare technical information about the visit: the page opened, the site you came from, your browser and device type, how long the page took to load, and your country, estimated from your IP address. The script does not use cookies or store anything in your browser, and Cloudflare does not use this data to identify or follow individual visitors. We only see aggregate numbers, such as visits per page, country and referring site. This applies to the website only: the app does not use Cloudflare.
+
 Google's privacy policy: [https://policies.google.com/privacy](https://policies.google.com/privacy)
 Firebase privacy: [https://firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
+Cloudflare's privacy policy: [https://www.cloudflare.com/privacypolicy/](https://www.cloudflare.com/privacypolicy/)
 Apple's privacy policy (Apple Health, Sign in with Apple, Core Location): [https://www.apple.com/legal/privacy/](https://www.apple.com/legal/privacy/)
 
 ## 3. What we do not do
@@ -67,7 +73,7 @@ Apple's privacy policy (Apple Health, Sign in with Apple, Core Location): [https
 
 ## 4. Legal bases
 
-Where data protection laws such as Brazil's LGPD (Lei Geral de Proteção de Dados) or the EU's GDPR apply, we process your data based on: the performance of our service when you create and use an account; our legitimate interest in keeping the app stable and understanding how it is used, for analytics and crash reports; and your consent for access to Apple Health and location, which you give and can withdraw through iOS permissions.
+Where data protection laws such as Brazil's LGPD (Lei Geral de Proteção de Dados) or the EU's GDPR apply, we process your data based on: the performance of our service when you create and use an account; our legitimate interest in keeping the app stable and understanding how it is used, for analytics, crash reports and counting website visits; and your consent for access to Apple Health and location, which you give and can withdraw through iOS permissions.
 
 ## 5. How long we keep data
 
@@ -77,7 +83,7 @@ Where data protection laws such as Brazil's LGPD (Lei Geral de Proteção de Dad
 
 ## 6. International transfers
 
-Google may process the data described in section 2 on servers outside your country, including in the United States, under its own safeguards for international data transfers.
+Google and Cloudflare may process the data described in section 2 on servers outside your country, including in the United States, under its own safeguards for international data transfers.
 
 ## 7. Your rights and choices
 
