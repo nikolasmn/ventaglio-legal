@@ -200,10 +200,10 @@ h1.display em {
 .cta { border-top: 2.5px solid var(--ink); background: var(--hatch); }
 .cta-inner { display: flex; flex-direction: column; align-items: center; gap: 20px; padding-top: 80px; padding-bottom: 80px; text-align: center; }
 .cta h2.display { font-size: clamp(44px, 6vw, 72px); }
-.store-btn { text-align: left; padding: 10px 30px; line-height: 1.15; }
-.store-btn small { display: block; font-size: 15px; font-weight: 400; }
-.store-btn span { display: block; font-size: 24px; }
-.store-btn .icon { width: 30px; height: 30px; }
+/* Selo oficial da Apple: sem moldura, sombra ou rotação (regras de marca da Apple) */
+.store-badge { display: inline-block; line-height: 0; padding: 6px; }
+.store-badge img { display: block; height: 54px; width: auto; }
+.store-badge-lg img { height: 64px; }
 .footer { border-top: 2.5px solid var(--ink); }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; padding-top: 22px; padding-bottom: 22px; font-size: 18px; }
 .footer .logo { font-size: 26px; }

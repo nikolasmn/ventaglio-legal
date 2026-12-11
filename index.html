@@ -36,6 +36,7 @@
     <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 8l9 6 9-6"/></symbol>
     <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6"/></symbol>
     <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></symbol>
   </defs>
 </svg>
@@ -71,16 +72,16 @@
     <h1 class="display" data-i18n-html="hero.h1">Seu jogo,<br>em <em>números.</em></h1>
     <p class="lead" data-i18n="hero.sub">Métricas de performance em tempo real direto no seu pulso. Frequência cardíaca, calorias, distância — tudo sincronizado com o HealthKit após cada partida.</p>
     <div class="hero-actions">
-      <a href="#download" class="btn btn-solid"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>App Store</a>
+      <a href="https://apps.apple.com/app/ventaglio-beach-tennis/id6784667665" target="_blank" rel="noopener" class="store-badge" data-store><img data-badge src="assets/badges/app-store-pt.svg" height="54" alt="Baixar na App Store" data-i18n-alt="cta.badge_alt"></a>
       <a href="#how" class="btn"><span data-i18n="nav.how">Como funciona</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
   <div class="hero-devices">
-    <div class="phone"><div class="phone-frame"><img src="assets/screen-dashboard.jpg" width="736" height="1600" alt="Tela inicial do Ventaglio no iPhone" data-i18n-alt="alt.dashboard"></div></div>
+    <div class="phone"><div class="phone-frame"><img src="assets/pt/screen-home.jpg" data-shot="home" width="736" height="1596" alt="Tela inicial do Ventaglio no iPhone, com a última partida" data-i18n-alt="alt.home"></div></div>
     <div class="hero-side">
       <p class="note tilt-l" data-i18n="hero.note1">ao vivo, no pulso</p>
       <svg class="doodle" viewBox="0 0 60 50" width="56" height="46" aria-hidden="true"><path d="M10 4 C 6 22, 18 36, 40 40"/><path d="M30 32 L41 40 L29 46"/></svg>
-      <div class="watch"><div class="watch-frame"><img src="assets/screen-watch.jpg" width="422" height="514" alt="Sessão em andamento no Apple Watch" data-i18n-alt="alt.watch"></div></div>
+      <div class="watch"><div class="watch-frame"><img src="assets/pt/screen-watch-live.jpg" data-shot="watch-live" width="416" height="496" alt="Partida em andamento no Apple Watch, com a frequência cardíaca" data-i18n-alt="alt.watch"></div></div>
       <p class="note tilt-r" data-i18n="hero.note2">depois, o histórico no iPhone</p>
     </div>
   </div>
@@ -156,18 +157,18 @@
     <p class="lead" data-i18n="ss.sub">Interface limpa, dados no centro. Tudo que você precisa saber sobre sua partida em um olhar.</p>
   </div>
   <div class="tabs">
-    <button type="button" class="tab active" data-screen="0" aria-pressed="true" data-i18n="ss.tab0">Dashboard</button>
-    <button type="button" class="tab" data-screen="1" aria-pressed="false" data-i18n="ss.tab1">Histórico</button>
-    <button type="button" class="tab" data-screen="2" aria-pressed="false" data-i18n="ss.tab2">Onboarding</button>
+    <button type="button" class="tab active" data-screen="0" aria-pressed="true" data-i18n="ss.tab0">Início</button>
+    <button type="button" class="tab" data-screen="1" aria-pressed="false" data-i18n="ss.tab1">Partida</button>
+    <button type="button" class="tab" data-screen="2" aria-pressed="false" data-i18n="ss.tab2">Histórico</button>
   </div>
   <div class="shots">
-    <button type="button" class="shot phone active" data-screen="0"><span class="phone-frame" style="display:block"><img src="assets/screen-dashboard.jpg" width="736" height="1600" loading="lazy" alt="Tela inicial do Ventaglio no iPhone" data-i18n-alt="alt.dashboard"></span></button>
-    <button type="button" class="shot phone" data-screen="1"><span class="phone-frame" style="display:block"><img src="assets/screen-history.jpg" width="736" height="1600" loading="lazy" alt="Histórico de sessões no iPhone" data-i18n-alt="alt.history"></span></button>
-    <button type="button" class="shot phone" data-screen="2"><span class="phone-frame" style="display:block"><img src="assets/screen-onboarding.jpg" width="736" height="1600" loading="lazy" alt="Tela de boas-vindas do Ventaglio" data-i18n-alt="alt.onboarding"></span></button>
+    <button type="button" class="shot phone active" data-screen="0"><span class="phone-frame" style="display:block"><img src="assets/pt/screen-home.jpg" data-shot="home" width="736" height="1596" loading="lazy" alt="Tela inicial do Ventaglio no iPhone, com a última partida" data-i18n-alt="alt.home"></span></button>
+    <button type="button" class="shot phone" data-screen="1"><span class="phone-frame" style="display:block"><img src="assets/pt/screen-detail.jpg" data-shot="detail" width="736" height="1596" loading="lazy" alt="Detalhe de uma partida no iPhone" data-i18n-alt="alt.detail"></span></button>
+    <button type="button" class="shot phone" data-screen="2"><span class="phone-frame" style="display:block"><img src="assets/pt/screen-history.jpg" data-shot="history" width="736" height="1596" loading="lazy" alt="Histórico de partidas no iPhone" data-i18n-alt="alt.history"></span></button>
   </div>
   <div class="shot-caption" aria-live="polite">
-    <h3 id="ss-caption-title">Dashboard</h3>
-    <p id="ss-caption-desc">Visão geral da sua última sessão com todas as métricas em um só lugar. Acompanhe sua evolução ao longo do tempo.</p>
+    <h3 id="ss-caption-title">Tela inicial</h3>
+    <p id="ss-caption-desc">A última partida logo de cara: duração, frequência cardíaca média, distância e calorias. E uma dica de beach tennis por dia.</p>
   </div>
 </section>
 </div>
@@ -215,7 +216,7 @@
       </div>
     </div>
     <div class="watch-show">
-      <div class="watch"><div class="watch-frame"><img src="assets/screen-watch.jpg" width="422" height="514" loading="lazy" alt="Sessão em andamento no Apple Watch" data-i18n-alt="alt.watch"></div></div>
+      <div class="watch"><div class="watch-frame"><img src="assets/pt/screen-watch-stats.jpg" data-shot="watch-stats" width="416" height="496" loading="lazy" alt="Segunda tela da partida no Apple Watch, com distância e passos" data-i18n-alt="alt.watch_stats"></div></div>
     </div>
   </div>
 </section>
@@ -273,8 +274,9 @@
   <div class="wrap cta-inner">
     <p class="eyebrow" data-i18n="cta.eyebrow">Disponível agora</p>
     <h2 class="display" data-i18n-html="cta.h2">Comece a <em>medir</em><br>sua evolução hoje</h2>
-    <p class="lead" data-i18n="cta.sub">Gratuito para iPhone e Apple Watch. Comece sua primeira sessão em minutos.</p>
-    <a href="#" class="btn btn-solid store-btn"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span><small data-i18n="cta.available_on">Disponível na</small><span>App Store</span></span></a>
+    <p class="lead" data-i18n="cta.sub">Gratuito para iPhone e Apple Watch. Comece sua primeira partida em minutos.</p>
+    <a href="https://apps.apple.com/app/ventaglio-beach-tennis/id6784667665" target="_blank" rel="noopener" class="store-badge store-badge-lg" data-store><img data-badge src="assets/badges/app-store-pt.svg" height="64" alt="Baixar na App Store" data-i18n-alt="cta.badge_alt"></a>
+    <a href="https://www.instagram.com/ventaglio.app/" class="btn" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg><span data-i18n="cta.follow">Seguir @ventaglio.app no Instagram</span></a>
   </div>
 </section>
 
@@ -288,6 +290,7 @@
       <li><a data-i18n="footer.privacy" id="footer-privacy" href="https://ventaglio.app/privacy-pt">Privacidade</a></li>
       <li><a data-i18n="footer.support" id="footer-support" href="https://ventaglio.app/support-pt">Suporte</a></li>
       <li><a data-i18n="footer.contact" href="mailto:support@ventaglio.app">Contato</a></li>
+      <li><a href="https://www.instagram.com/ventaglio.app/" target="_blank" rel="noopener">Instagram</a></li>
     </ul>
     <span class="footer-copy">© 2026 Ventaglio · Nikolas Mesquita do Nascimento</span>
   </div>
@@ -332,16 +335,16 @@ const T = {
     "feat.f6.desc": "Todas as suas sessões organizadas no iPhone. Acompanhe sua evolução ao longo do tempo com dados persistentes.",
     "ss.h2": "Desenhado para<br>quem <em>joga de verdade.</em>",
     "ss.sub": "Interface limpa, dados no centro. Tudo que você precisa saber sobre sua partida em um olhar.",
-    "ss.tab0": "Dashboard",
-    "ss.tab1": "Histórico",
-    "ss.tab2": "Onboarding",
+    "ss.tab0": "Início",
+    "ss.tab1": "Partida",
+    "ss.tab2": "Histórico",
     "ss.steps": "Passos",
-    "ss.cap0.title": "Dashboard",
-    "ss.cap0.desc": "Visão geral da sua última sessão com todas as métricas em um só lugar. Acompanhe sua evolução ao longo do tempo.",
-    "ss.cap1.title": "Histórico de sessões",
-    "ss.cap1.desc": "Todas as suas partidas organizadas cronologicamente. Revise cada sessão com calorias, distância e frequência cardíaca.",
-    "ss.cap2.title": "Primeiros passos",
-    "ss.cap2.desc": "Configure seu perfil em segundos: nome, nível e mão dominante. Esses dados ficam só no seu iPhone.",
+    "ss.cap0.title": "Tela inicial",
+    "ss.cap0.desc": "A última partida logo de cara: duração, frequência cardíaca média, distância e calorias. E uma dica de beach tennis por dia.",
+    "ss.cap1.title": "Detalhe da partida",
+    "ss.cap1.desc": "Frequência cardíaca média, mínima e máxima, zona de esforço, calorias, distância e passos de cada jogo.",
+    "ss.cap2.title": "Histórico",
+    "ss.cap2.desc": "Todas as partidas em ordem, cada uma com a sua zona de esforço, para comparar um jogo com o outro.",
     "ms.max_hr_label": "FC Máxima · sessão anterior",
     "ms.max_hr_sub": "Registrado aos 38 min de partida",
     "ms.kcal_sub": "kcal em 68 min",
@@ -388,8 +391,11 @@ const T = {
     "about.privacy_title": "Privacidade em primeiro lugar",
     "cta.eyebrow": "Disponível agora",
     "cta.h2": "Comece a <em>medir</em><br>sua evolução hoje",
-    "cta.sub": "Gratuito para iPhone e Apple Watch. Comece sua primeira sessão em minutos.",
+    "cta.sub": "Gratuito para iPhone e Apple Watch. Comece sua primeira partida em minutos.",
     "cta.available_on": "Disponível na",
+    "cta.follow": "Seguir @ventaglio.app no Instagram",
+    "cta.badge_alt": "Baixar na App Store",
+    "cta.badge_src": "assets/badges/app-store-pt.svg",
     "footer.privacy": "Privacidade",
     "footer.support": "Suporte",
     "footer.contact": "Contato",
@@ -400,10 +406,11 @@ const T = {
     "about.data_sub": "Dados integrados e persistentes",
     "hero.note1": "ao vivo, no pulso",
     "hero.note2": "depois, o histórico no iPhone",
-    "alt.dashboard": "Tela inicial do Ventaglio no iPhone",
-    "alt.history": "Histórico de sessões no iPhone",
-    "alt.onboarding": "Tela de boas-vindas do Ventaglio",
-    "alt.watch": "Sessão em andamento no Apple Watch"
+    "alt.home": "Tela inicial do Ventaglio no iPhone, com a última partida",
+    "alt.detail": "Detalhe de uma partida no iPhone",
+    "alt.history": "Histórico de partidas no iPhone",
+    "alt.watch": "Partida em andamento no Apple Watch, com a frequência cardíaca",
+    "alt.watch_stats": "Segunda tela da partida no Apple Watch, com distância e passos"
   },
   "en": {
     "nav.how": "How it works",
@@ -441,16 +448,16 @@ const T = {
     "feat.f6.desc": "All your sessions organized on iPhone. Track your progress over time with persistent data.",
     "ss.h2": "Designed for<br>those who <em>really play.</em>",
     "ss.sub": "Clean interface, data front and center. Everything you need to know about your match at a glance.",
-    "ss.tab0": "Dashboard",
-    "ss.tab1": "History",
-    "ss.tab2": "Onboarding",
+    "ss.tab0": "Home",
+    "ss.tab1": "Match",
+    "ss.tab2": "History",
     "ss.steps": "Steps",
-    "ss.cap0.title": "Dashboard",
-    "ss.cap0.desc": "Overview of your last session with all metrics in one place. Track your progress over time.",
-    "ss.cap1.title": "Session history",
-    "ss.cap1.desc": "All your matches organized chronologically. Review each session's calories, distance and heart rate.",
-    "ss.cap2.title": "Getting started",
-    "ss.cap2.desc": "Set up your profile in seconds: name, skill level and dominant hand. This data stays on your iPhone.",
+    "ss.cap0.title": "Home",
+    "ss.cap0.desc": "Your last match up front: duration, average heart rate, distance and calories. Plus a beach tennis tip every day.",
+    "ss.cap1.title": "Match details",
+    "ss.cap1.desc": "Average, minimum and maximum heart rate, effort zone, calories, distance and steps for every match.",
+    "ss.cap2.title": "History",
+    "ss.cap2.desc": "All your matches in order, each with its effort zone, so you can compare one game with the next.",
     "ms.max_hr_label": "Max HR · previous session",
     "ms.max_hr_sub": "Recorded at 38 min into the match",
     "ms.kcal_sub": "kcal in 68 min",
@@ -497,8 +504,11 @@ const T = {
     "about.privacy_title": "Privacy first",
     "cta.eyebrow": "Available now",
     "cta.h2": "Start <em>measuring</em><br>your progress today",
-    "cta.sub": "Free for iPhone and Apple Watch. Start your first session in minutes.",
+    "cta.sub": "Free for iPhone and Apple Watch. Start your first match in minutes.",
     "cta.available_on": "Available on the",
+    "cta.follow": "Follow @ventaglio.app on Instagram",
+    "cta.badge_alt": "Download on the App Store",
+    "cta.badge_src": "assets/badges/app-store-en.svg",
     "footer.privacy": "Privacy",
     "footer.support": "Support",
     "footer.contact": "Contact",
@@ -509,12 +519,16 @@ const T = {
     "about.data_sub": "Integrated, persistent data",
     "hero.note1": "live, on your wrist",
     "hero.note2": "then, your history on iPhone",
-    "alt.dashboard": "Ventaglio home screen on iPhone",
-    "alt.history": "Session history on iPhone",
-    "alt.onboarding": "Ventaglio welcome screen",
-    "alt.watch": "Session in progress on Apple Watch"
+    "alt.home": "Ventaglio home screen on iPhone, showing the last match",
+    "alt.detail": "Match details on iPhone",
+    "alt.history": "Match history on iPhone",
+    "alt.watch": "Match in progress on Apple Watch, showing heart rate",
+    "alt.watch_stats": "Second match screen on Apple Watch, with distance and steps"
   }
 };
+
+/* ─── Link da App Store, usado em todos os selos da página ─── */
+const APP_STORE_URL = 'https://apps.apple.com/app/ventaglio-beach-tennis/id6784667665';
 
 let currentLang = 'pt';
 let currentScreen = 0;
@@ -542,6 +556,10 @@ function applyLang(lang) {
     const v = d[el.getAttribute('data-i18n-alt')];
     if (v !== undefined) el.alt = v;
   });
+  document.querySelectorAll('img[data-shot]').forEach(img => {
+    img.src = 'assets/' + lang + '/screen-' + img.dataset.shot + '.jpg';
+  });
+  document.querySelectorAll('img[data-badge]').forEach(img => { img.src = d['cta.badge_src']; });
   document.getElementById('footer-privacy').href = d['footer.privacy_href'];
   document.getElementById('footer-support').href = d['footer.support_href'];
   updateCaption();
@@ -564,6 +582,7 @@ function showScreen(idx) {
   updateCaption();
 }
 
+document.querySelectorAll('a[data-store]').forEach(a => { a.href = APP_STORE_URL; a.target = '_blank'; a.rel = 'noopener'; });
 document.querySelectorAll('.lang-btn').forEach(btn => btn.addEventListener('click', () => applyLang(btn.dataset.lang)));
 document.querySelectorAll('.tab, .shot').forEach(el => el.addEventListener('click', () => showScreen(Number(el.dataset.screen))));
 
