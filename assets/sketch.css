@@ -252,3 +252,9 @@ h1.display em {
   html { scroll-behavior: auto; }
   .shot, .faq-question .icon { transition: none; }
 }
+
+/* Sugestão da outra versão de idioma */
+.lang-hint { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 8px 16px; background: var(--ink); color: var(--paper); font-family: var(--hand); font-size: 17px; }
+.lang-hint a { color: var(--paper); text-decoration: underline; }
+.lang-hint button { border: 0; background: transparent; color: var(--paper); font-size: 22px; line-height: 1; cursor: pointer; min-width: 32px; min-height: 32px; }
+a.lang-btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }

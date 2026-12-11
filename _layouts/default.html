@@ -5,6 +5,23 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{{ page.title }} · Ventaglio</title>
+{% assign path = page.url | remove: '.html' %}{% if pt %}{% assign pt_path = path %}{% assign en_path = path | remove: '-pt' %}{% else %}{% assign en_path = path %}{% assign pt_path = path | append: '-pt' %}{% endif %}
+<meta name="description" content="{{ page.description }}">
+<link rel="canonical" href="https://ventaglio.app{{ path }}">
+<link rel="alternate" hreflang="pt-BR" href="https://ventaglio.app{{ pt_path }}">
+<link rel="alternate" hreflang="en" href="https://ventaglio.app{{ en_path }}">
+<link rel="alternate" hreflang="x-default" href="https://ventaglio.app{{ en_path }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ventaglio">
+<meta property="og:locale" content="{% if pt %}pt_BR{% else %}en_US{% endif %}">
+<meta property="og:url" content="https://ventaglio.app{{ path }}">
+<meta property="og:title" content="{{ page.title }} · Ventaglio">
+<meta property="og:description" content="{{ page.description }}">
+<meta property="og:image" content="https://ventaglio.app/assets/og/og-{% if pt %}pt{% else %}en{% endif %}.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6784667665, affiliate-data=pt=129021189&amp;ct=smart-banner&amp;mt=8">
 <meta name="theme-color" content="#FAFAF6">
 <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">
 <link rel="icon" href="{{ '/favicon.png' | relative_url }}" type="image/png" sizes="96x96">
@@ -17,7 +34,7 @@
 <body>
 <header class="nav scrolled">
   <div class="wrap nav-inner">
-    <a href="{{ '/' | relative_url }}" class="logo">Ventaglio</a>
+    <a href="{% if pt %}/{% else %}/en/{% endif %}" class="logo">Ventaglio</a>
     <div class="nav-right">
       {% if pt %}
       <a href="{{ '/privacy-pt' | relative_url }}" class="btn btn-small">Privacidade</a>
@@ -34,7 +51,7 @@
 </main>
 <footer class="footer">
   <div class="wrap footer-inner">
-    <a href="{{ '/' | relative_url }}" class="logo">Ventaglio</a>
+    <a href="{% if pt %}/{% else %}/en/{% endif %}" class="logo">Ventaglio</a>
     <ul class="footer-links">
       <li><a href="mailto:support@ventaglio.app">support@ventaglio.app</a></li>
     </ul>

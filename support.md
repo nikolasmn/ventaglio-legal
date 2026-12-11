@@ -1,11 +1,12 @@
 ---
 layout: default
 title: Support
+description: "Help for Ventaglio, the beach tennis app for Apple Watch and iPhone: requirements, syncing, permissions, account deletion and contact."
 ---
 
 # Ventaglio Support
 
-[← Back to home](./)
+[← Back to home](/en/)
 
 Welcome to Ventaglio support. We're here to help.
 
@@ -60,4 +61,4 @@ Ventaglio is an independent app built by a single developer who plays beach tenn
 
 ---
 
-[← Back to home](./) · [Suporte (Português)](./support-pt)
+[← Back to home](/en/) · [Suporte (Português)](./support-pt)

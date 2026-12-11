@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Política de Privacidade
+description: "Como o Ventaglio, app de beach tennis para Apple Watch, trata seus dados: saúde e partidas ficam nos seus aparelhos. Sem anúncios, sem rastreamento."
 ---
 
 # Política de Privacidade

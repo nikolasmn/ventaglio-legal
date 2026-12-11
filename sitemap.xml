@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://ventaglio.app/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ventaglio.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ventaglio.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ventaglio.app/en/"/>
+  </url>
+  <url>
+    <loc>https://ventaglio.app/en/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ventaglio.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ventaglio.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ventaglio.app/en/"/>
+  </url>
+  <url>
+    <loc>https://ventaglio.app/support-pt</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ventaglio.app/support-pt"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ventaglio.app/support"/>
+  </url>
+  <url>
+    <loc>https://ventaglio.app/support</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ventaglio.app/support-pt"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ventaglio.app/support"/>
+  </url>
+  <url>
+    <loc>https://ventaglio.app/privacy-pt</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ventaglio.app/privacy-pt"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ventaglio.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://ventaglio.app/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ventaglio.app/privacy-pt"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ventaglio.app/privacy"/>
+  </url>
+</urlset>

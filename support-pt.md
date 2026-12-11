@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Suporte
+description: "Ajuda do Ventaglio, app de beach tennis para Apple Watch e iPhone: requisitos, sincronização, permissões, exclusão de conta e contato."
 ---
 
 # Suporte Ventaglio

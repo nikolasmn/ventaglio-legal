@@ -3,16 +3,53 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ventaglio — Beach Tennis Metrics</title>
-<meta name="description" content="Métricas das suas partidas de beach tennis no Apple Watch, com o histórico no iPhone. Beach tennis match metrics on Apple Watch, with your history on iPhone.">
+<!-- SEO:BEGIN (PT; a versão EN fica em _tools/build-en.py) -->
+<title>Ventaglio – app de beach tennis para Apple Watch</title>
+<meta name="description" content="Meça suas partidas de beach tennis no Apple Watch: frequência cardíaca, zona de esforço, calorias, distância e passos, com o histórico no iPhone. Grátis.">
+<link rel="canonical" href="https://ventaglio.app/">
+<link rel="alternate" hreflang="pt-BR" href="https://ventaglio.app/">
+<link rel="alternate" hreflang="en" href="https://ventaglio.app/en/">
+<link rel="alternate" hreflang="x-default" href="https://ventaglio.app/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ventaglio">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://ventaglio.app/">
+<meta property="og:title" content="Ventaglio – app de beach tennis para Apple Watch">
+<meta property="og:description" content="Frequência cardíaca, calorias, distância e passos de cada partida, ao vivo no pulso e com o histórico no iPhone. Grátis na App Store.">
+<meta property="og:image" content="https://ventaglio.app/assets/og/og-pt.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Seu jogo de beach tennis, em números: o Ventaglio no iPhone e no Apple Watch">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6784667665, affiliate-data=pt=129021189&amp;ct=smart-banner&amp;mt=8">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Ventaglio – Beach Tennis",
+  "description": "App de beach tennis para Apple Watch e iPhone: frequência cardíaca, zona de esforço, calorias, distância e passos de cada partida, com o histórico no iPhone.",
+  "inLanguage": "pt-BR",
+  "url": "https://ventaglio.app/",
+  "image": "https://ventaglio.app/apple-touch-icon.png",
+  "screenshot": ["https://ventaglio.app/assets/pt/screen-home.jpg", "https://ventaglio.app/assets/pt/screen-detail.jpg", "https://ventaglio.app/assets/pt/screen-watch-live.jpg"],
+  "operatingSystem": "iOS 17.0 ou mais recente; watchOS 10.0 ou mais recente",
+  "applicationCategory": "HealthApplication",
+  "applicationSubCategory": "Sports",
+  "installUrl": "https://apps.apple.com/app/ventaglio-beach-tennis/id6784667665",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"},
+  "author": {"@type": "Person", "name": "Nikolas Mesquita do Nascimento"}
+}
+</script>
+<!-- SEO:END -->
 <meta name="theme-color" content="#FAFAF6">
-<link rel="icon" href="favicon.ico" sizes="48x48">
-<link rel="icon" href="favicon.png" type="image/png" sizes="96x96">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cabin+Sketch:wght@700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
-<link href="assets/sketch.css" rel="stylesheet">
+<link href="/assets/sketch.css" rel="stylesheet">
 </head>
 <body>
 
@@ -55,8 +92,8 @@
     </nav>
     <div class="nav-right">
       <div class="lang-switcher" role="group" aria-label="Idioma / Language">
-        <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true" aria-label="Português">PT</button>
-        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+        <a href="/" class="lang-btn active" data-lang="pt" hreflang="pt-BR" lang="pt-BR" aria-current="page" aria-label="Português">PT</a>
+        <a href="/en/" class="lang-btn" data-lang="en" hreflang="en" lang="en" aria-label="English">EN</a>
       </div>
       <a href="#download" class="btn btn-small nav-cta" data-i18n="nav.cta">Baixar App</a>
     </div>
@@ -68,20 +105,20 @@
 <!-- ═══ HERO ═══ -->
 <section class="wrap hero">
   <div class="hero-copy">
-    <p class="eyebrow">Beach Tennis · iOS &amp; Apple Watch</p>
+    <p class="eyebrow" data-i18n="hero.eyebrow">App de beach tennis para Apple Watch e iPhone</p>
     <h1 class="display" data-i18n-html="hero.h1">Seu jogo,<br>em <em>números.</em></h1>
     <p class="lead" data-i18n="hero.sub">Frequência cardíaca, calorias, distância e passos ao vivo no Apple Watch. Ao terminar, a partida chega sozinha ao iPhone e fica salva no app Saúde.</p>
     <div class="hero-actions">
-      <a href="https://apps.apple.com/app/apple-store/id6784667665?pt=129021189&amp;ct=site&amp;mt=8" target="_blank" rel="noopener" class="store-badge" data-store><img data-badge src="assets/badges/app-store-pt.svg" height="54" alt="Baixar na App Store" data-i18n-alt="cta.badge_alt"></a>
+      <a href="https://apps.apple.com/app/apple-store/id6784667665?pt=129021189&amp;ct=site&amp;mt=8" target="_blank" rel="noopener" class="store-badge" data-store><img data-badge src="/assets/badges/app-store-pt.svg" height="54" alt="Baixar na App Store" data-i18n-alt="cta.badge_alt"></a>
       <a href="#how" class="btn"><span data-i18n="nav.how">Como funciona</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
   <div class="hero-devices">
-    <div class="phone"><div class="phone-frame"><img src="assets/pt/screen-home.jpg" data-shot="home" width="736" height="1596" alt="Tela inicial do Ventaglio no iPhone, com a última partida" data-i18n-alt="alt.home"></div></div>
+    <div class="phone"><div class="phone-frame"><img src="/assets/pt/screen-home.jpg" data-shot="home" width="736" height="1596" alt="Tela inicial do Ventaglio no iPhone, com a última partida" data-i18n-alt="alt.home"></div></div>
     <div class="hero-side">
       <p class="note tilt-l" data-i18n="hero.note1">ao vivo, no pulso</p>
       <svg class="doodle" viewBox="0 0 60 50" width="56" height="46" aria-hidden="true"><path d="M10 4 C 6 22, 18 36, 40 40"/><path d="M30 32 L41 40 L29 46"/></svg>
-      <div class="watch"><div class="watch-frame"><img src="assets/pt/screen-watch-live.jpg" data-shot="watch-live" width="416" height="496" alt="Partida em andamento no Apple Watch, com a frequência cardíaca" data-i18n-alt="alt.watch"></div></div>
+      <div class="watch"><div class="watch-frame"><img src="/assets/pt/screen-watch-live.jpg" data-shot="watch-live" width="416" height="496" alt="Partida em andamento no Apple Watch, com a frequência cardíaca" data-i18n-alt="alt.watch"></div></div>
       <p class="note tilt-r" data-i18n="hero.note2">depois, o histórico no iPhone</p>
     </div>
   </div>
@@ -162,9 +199,9 @@
     <button type="button" class="tab" data-screen="2" aria-pressed="false" data-i18n="ss.tab2">Histórico</button>
   </div>
   <div class="shots">
-    <button type="button" class="shot phone active" data-screen="0"><span class="phone-frame" style="display:block"><img src="assets/pt/screen-home.jpg" data-shot="home" width="736" height="1596" loading="lazy" alt="Tela inicial do Ventaglio no iPhone, com a última partida" data-i18n-alt="alt.home"></span></button>
-    <button type="button" class="shot phone" data-screen="1"><span class="phone-frame" style="display:block"><img src="assets/pt/screen-detail.jpg" data-shot="detail" width="736" height="1596" loading="lazy" alt="Detalhe de uma partida no iPhone" data-i18n-alt="alt.detail"></span></button>
-    <button type="button" class="shot phone" data-screen="2"><span class="phone-frame" style="display:block"><img src="assets/pt/screen-history.jpg" data-shot="history" width="736" height="1596" loading="lazy" alt="Histórico de partidas no iPhone" data-i18n-alt="alt.history"></span></button>
+    <button type="button" class="shot phone active" data-screen="0"><span class="phone-frame" style="display:block"><img src="/assets/pt/screen-home.jpg" data-shot="home" width="736" height="1596" loading="lazy" alt="Tela inicial do Ventaglio no iPhone, com a última partida" data-i18n-alt="alt.home"></span></button>
+    <button type="button" class="shot phone" data-screen="1"><span class="phone-frame" style="display:block"><img src="/assets/pt/screen-detail.jpg" data-shot="detail" width="736" height="1596" loading="lazy" alt="Detalhe de uma partida no iPhone" data-i18n-alt="alt.detail"></span></button>
+    <button type="button" class="shot phone" data-screen="2"><span class="phone-frame" style="display:block"><img src="/assets/pt/screen-history.jpg" data-shot="history" width="736" height="1596" loading="lazy" alt="Histórico de partidas no iPhone" data-i18n-alt="alt.history"></span></button>
   </div>
   <div class="shot-caption" aria-live="polite">
     <h3 id="ss-caption-title">Tela inicial</h3>
@@ -216,7 +253,7 @@
       </div>
     </div>
     <div class="watch-show">
-      <div class="watch"><div class="watch-frame"><img src="assets/pt/screen-watch-stats.jpg" data-shot="watch-stats" width="416" height="496" loading="lazy" alt="Segunda tela da partida no Apple Watch, com distância e passos" data-i18n-alt="alt.watch_stats"></div></div>
+      <div class="watch"><div class="watch-frame"><img src="/assets/pt/screen-watch-stats.jpg" data-shot="watch-stats" width="416" height="496" loading="lazy" alt="Segunda tela da partida no Apple Watch, com distância e passos" data-i18n-alt="alt.watch_stats"></div></div>
     </div>
   </div>
 </section>
@@ -277,7 +314,7 @@
     <p class="eyebrow" data-i18n="cta.eyebrow">Disponível agora</p>
     <h2 class="display" data-i18n-html="cta.h2">Comece a <em>medir</em><br>sua evolução hoje</h2>
     <p class="lead" data-i18n="cta.sub">Gratuito para iPhone e Apple Watch. Comece sua primeira partida em minutos.</p>
-    <a href="https://apps.apple.com/app/apple-store/id6784667665?pt=129021189&amp;ct=site&amp;mt=8" target="_blank" rel="noopener" class="store-badge store-badge-lg" data-store><img data-badge src="assets/badges/app-store-pt.svg" height="64" alt="Baixar na App Store" data-i18n-alt="cta.badge_alt"></a>
+    <a href="https://apps.apple.com/app/apple-store/id6784667665?pt=129021189&amp;ct=site&amp;mt=8" target="_blank" rel="noopener" class="store-badge store-badge-lg" data-store><img data-badge src="/assets/badges/app-store-pt.svg" height="64" alt="Baixar na App Store" data-i18n-alt="cta.badge_alt"></a>
     <a href="https://www.instagram.com/ventaglio.app/" class="btn" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg><span data-i18n="cta.follow">Seguir @ventaglio.app no Instagram</span></a>
   </div>
 </section>
@@ -397,7 +434,7 @@ const T = {
     "cta.available_on": "Disponível na",
     "cta.follow": "Seguir @ventaglio.app no Instagram",
     "cta.badge_alt": "Baixar na App Store",
-    "cta.badge_src": "assets/badges/app-store-pt.svg",
+    "cta.badge_src": "/assets/badges/app-store-pt.svg",
     "footer.privacy": "Privacidade",
     "footer.support": "Suporte",
     "footer.contact": "Contato",
@@ -425,7 +462,11 @@ const T = {
     "faq.q7": "Funciona sem Apple Watch?",
     "faq.a7": "Não. As métricas são registradas no Apple Watch, e o app dele só funciona junto com o do iPhone. Sem o Watch, o iPhone mostra as dicas de beach tennis e o histórico fica vazio. Não há versão para Android.",
     "faq.q8": "O app está em português?",
-    "faq.a8": "Por enquanto, o app está em inglês. A página na App Store, este site e o suporte estão em português e em inglês."
+    "faq.a8": "Por enquanto, o app está em inglês. A página na App Store, este site e o suporte estão em português e em inglês.",
+    "hero.eyebrow": "App de beach tennis para Apple Watch e iPhone",
+    "hint.text": "Prefer English? Open the English version →",
+    "hint.href": "/en/",
+    "hint.close": "Close"
   },
   "en": {
     "nav.how": "How it works",
@@ -523,7 +564,7 @@ const T = {
     "cta.available_on": "Available on the",
     "cta.follow": "Follow @ventaglio.app on Instagram",
     "cta.badge_alt": "Download on the App Store",
-    "cta.badge_src": "assets/badges/app-store-en.svg",
+    "cta.badge_src": "/assets/badges/app-store-en.svg",
     "footer.privacy": "Privacy",
     "footer.support": "Support",
     "footer.contact": "Contact",
@@ -551,7 +592,11 @@ const T = {
     "faq.q7": "Does it work without an Apple Watch?",
     "faq.a7": "No. Metrics are recorded on the Apple Watch, and its app works together with the iPhone app. Without a Watch, the iPhone shows the beach tennis tips and the history stays empty. There's no Android version.",
     "faq.q8": "Is the app in Portuguese?",
-    "faq.a8": "For now, the app is in English. The App Store page, this site and support are available in English and Portuguese."
+    "faq.a8": "For now, the app is in English. The App Store page, this site and support are available in English and Portuguese.",
+    "hero.eyebrow": "Beach tennis app for Apple Watch and iPhone",
+    "hint.text": "Prefere português? Abra a versão em português →",
+    "hint.href": "/",
+    "hint.close": "Fechar"
   }
 };
 
@@ -585,18 +630,12 @@ function applyLang(lang) {
     if (v !== undefined) el.alt = v;
   });
   document.querySelectorAll('img[data-shot]').forEach(img => {
-    img.src = 'assets/' + lang + '/screen-' + img.dataset.shot + '.jpg';
+    img.src = '/assets/' + lang + '/screen-' + img.dataset.shot + '.jpg';
   });
   document.querySelectorAll('img[data-badge]').forEach(img => { img.src = d['cta.badge_src']; });
   document.getElementById('footer-privacy').href = d['footer.privacy_href'];
   document.getElementById('footer-support').href = d['footer.support_href'];
   updateCaption();
-  document.querySelectorAll('.lang-btn').forEach(btn => {
-    const on = btn.dataset.lang === lang;
-    btn.classList.toggle('active', on);
-    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-  });
-  try { localStorage.setItem('ventaglio_lang', lang); } catch (e) {}
 }
 
 function showScreen(idx) {
@@ -611,7 +650,6 @@ function showScreen(idx) {
 }
 
 document.querySelectorAll('a[data-store]').forEach(a => { a.href = APP_STORE_URL; a.target = '_blank'; a.rel = 'noopener'; });
-document.querySelectorAll('.lang-btn').forEach(btn => btn.addEventListener('click', () => applyLang(btn.dataset.lang)));
 document.querySelectorAll('.tab, .shot').forEach(el => el.addEventListener('click', () => showScreen(Number(el.dataset.screen))));
 
 document.querySelectorAll('.faq-question').forEach(btn => {
@@ -632,12 +670,24 @@ document.querySelectorAll('.faq-question').forEach(btn => {
 const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 8), { passive: true });
 
+const PAGE_LANG = document.documentElement.lang.indexOf('pt') === 0 ? 'pt' : 'en';
+applyLang(PAGE_LANG);
+
+/* Sugere a outra versão a quem tem o navegador no outro idioma (sem redirecionar) */
 (function () {
-  let saved = null;
-  try { saved = localStorage.getItem('ventaglio_lang'); } catch (e) {}
-  if (saved && T[saved]) return applyLang(saved);
-  const browserLang = (navigator.language || 'pt').toLowerCase();
-  applyLang(browserLang.startsWith('pt') ? 'pt' : 'en');
+  const browserPt = (navigator.language || '').toLowerCase().indexOf('pt') === 0;
+  if (browserPt === (PAGE_LANG === 'pt')) return;
+  try { if (sessionStorage.getItem('ventaglio_hint_closed')) return; } catch (e) {}
+  const d = T[PAGE_LANG];
+  const bar = document.createElement('div');
+  bar.className = 'lang-hint';
+  bar.setAttribute('lang', PAGE_LANG === 'pt' ? 'en' : 'pt-BR');
+  bar.innerHTML = '<a href="' + d['hint.href'] + '">' + d['hint.text'] + '</a><button type="button" aria-label="' + d['hint.close'] + '">×</button>';
+  bar.querySelector('button').addEventListener('click', () => {
+    bar.remove();
+    try { sessionStorage.setItem('ventaglio_hint_closed', '1'); } catch (e) {}
+  });
+  document.body.prepend(bar);
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a76fcd2414864839ad049dc1f84dacc2"}'></script><!-- End Cloudflare Web Analytics -->

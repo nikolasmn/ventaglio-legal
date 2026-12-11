@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Privacy Policy
+description: "How Ventaglio, the beach tennis app for Apple Watch, handles your data: health and match data stay on your devices. No ads, no tracking."
 ---
 
 # Privacy Policy
@@ -8,7 +9,7 @@ title: Privacy Policy
 **Effective date:** November 8, 2026
 **Last updated:** December 11, 2026
 
-[← Back to home](./) · [Política de Privacidade (Português)](./privacy-pt)
+[← Back to home](/en/) · [Política de Privacidade (Português)](./privacy-pt)
 
 Ventaglio is a beach tennis app for iPhone and Apple Watch that records your match metrics. This policy explains what data the app uses, where it stays, and the choices you have.
 
@@ -111,4 +112,4 @@ Nikolas Mesquita do Nascimento — [support@ventaglio.app](mailto:support@ventag
 
 ---
 
-[← Back to home](./) · [Política de Privacidade (Português)](./privacy-pt)
+[← Back to home](/en/) · [Política de Privacidade (Português)](./privacy-pt)
