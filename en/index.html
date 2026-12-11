@@ -290,6 +290,7 @@
     <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false"><span data-i18n="faq.q6">How do I delete my account?</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button><div class="faq-answer" data-i18n-html="faq.a6">In the app, go to Settings → Delete Account. Your account, profile and match history on the iPhone are deleted right away, permanently. Workouts saved to Apple Health stay there, under your control. If you can't access the app, email <a href="mailto:support@ventaglio.app">support@ventaglio.app</a>.</div></div>
     <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false"><span data-i18n="faq.q7">Does it work without an Apple Watch?</span></button><div class="faq-answer" data-i18n="faq.a7">No. Metrics are recorded on the Apple Watch, and its app works together with the iPhone app. Without a Watch, the iPhone shows the beach tennis tips and the history stays empty. There's no Android version.</div></div>
     <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false"><span data-i18n="faq.q8">Is the app in Portuguese?</span></button><div class="faq-answer" data-i18n="faq.a8">For now, the app is in English. The App Store page, this site and support are available in English and Portuguese.</div></div>
+    <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false"><span data-i18n="faq.q9">Which workout should I pick in the Workout app for beach tennis?</span></button><div class="faq-answer" data-i18n-html="faq.a9">The Workout app has no beach tennis workout, so players usually pick Tennis or Other. Our guide <a href="/en/guides/beach-tennis-on-apple-watch/">How to track beach tennis on Apple Watch</a> explains what each option measures.</div></div>
   </div>
 </section>
 
@@ -329,6 +330,7 @@
     <ul class="footer-links">
       <li><a data-i18n="footer.privacy" id="footer-privacy" href="https://ventaglio.app/privacy">Privacy</a></li>
       <li><a data-i18n="footer.support" id="footer-support" href="https://ventaglio.app/support">Support</a></li>
+      <li><a data-i18n="footer.guide" id="footer-guide" href="/en/guides/beach-tennis-on-apple-watch/">Guide: beach tennis on Apple Watch</a></li>
       <li><a data-i18n="footer.contact" href="mailto:support@ventaglio.app">Contact</a></li>
       <li><a href="https://www.instagram.com/ventaglio.app/" target="_blank" rel="noopener">Instagram</a></li>
     </ul>
@@ -467,7 +469,11 @@ const T = {
     "hero.eyebrow": "App de beach tennis para Apple Watch e iPhone",
     "hint.text": "Prefer English? Open the English version →",
     "hint.href": "/en/",
-    "hint.close": "Close"
+    "hint.close": "Close",
+    "faq.q9": "Qual treino escolher no app Exercício para beach tennis?",
+    "faq.a9": "O app Exercício não tem um treino de beach tennis: quem joga costuma usar Tênis ou Outro. Explicamos o que cada opção mede no guia <a href=\"/guias/beach-tennis-no-apple-watch/\">Como registrar beach tennis no Apple Watch</a>.",
+    "footer.guide": "Guia: beach tennis no Apple Watch",
+    "footer.guide_href": "/guias/beach-tennis-no-apple-watch/"
   },
   "en": {
     "nav.how": "How it works",
@@ -597,7 +603,11 @@ const T = {
     "hero.eyebrow": "Beach tennis app for Apple Watch and iPhone",
     "hint.text": "Prefere português? Abra a versão em português →",
     "hint.href": "/",
-    "hint.close": "Fechar"
+    "hint.close": "Fechar",
+    "faq.q9": "Which workout should I pick in the Workout app for beach tennis?",
+    "faq.a9": "The Workout app has no beach tennis workout, so players usually pick Tennis or Other. Our guide <a href=\"/en/guides/beach-tennis-on-apple-watch/\">How to track beach tennis on Apple Watch</a> explains what each option measures.",
+    "footer.guide": "Guide: beach tennis on Apple Watch",
+    "footer.guide_href": "/en/guides/beach-tennis-on-apple-watch/"
   }
 };
 
@@ -636,6 +646,7 @@ function applyLang(lang) {
   document.querySelectorAll('img[data-badge]').forEach(img => { img.src = d['cta.badge_src']; });
   document.getElementById('footer-privacy').href = d['footer.privacy_href'];
   document.getElementById('footer-support').href = d['footer.support_href'];
+  document.getElementById('footer-guide').href = d['footer.guide_href'];
   updateCaption();
 }
 

@@ -11,3 +11,4 @@ Legal pages for Ventaglio app (privacy policy, support)
   e faça commit dos dois arquivos juntos.
 - Páginas legais (`privacy*.md`, `support*.md`) usam `_layouts/default.html`, que já traz canonical, hreflang e Open Graph. Cada página precisa de `description` no front matter.
 - `sitemap.xml` é escrito à mão: ao criar uma página nova, acrescente-a lá.
+- Guias: Markdown em `guias/` (PT) e `en/guides/` (EN), com `layout: default`, `lang`, `type: guide`, `permalink`, `alt` (endereço da outra versão), `date` e `cta: true` no front matter. O layout cuida de hreflang, dados estruturados (Article) e da caixa da App Store no fim (`_includes/cta.html`). Ao publicar um guia novo, acrescente as duas versões no `sitemap.xml` e um link no site.

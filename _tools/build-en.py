@@ -118,6 +118,7 @@ def main():
     body = body.replace('/assets/badges/app-store-pt.svg', '/assets/badges/app-store-en.svg')
     body = re.sub(r'(id="footer-privacy" href=")[^"]*', r'\g<1>' + en['footer.privacy_href'], body)
     body = re.sub(r'(id="footer-support" href=")[^"]*', r'\g<1>' + en['footer.support_href'], body)
+    body = re.sub(r'(id="footer-guide" href=")[^"]*', r'\g<1>' + en['footer.guide_href'], body)
 
     # legenda inicial da galeria e rótulo da navegação
     body = re.sub(r'(<h3 id="ss-caption-title">)[^<]*', r'\g<1>' + html.escape(en['ss.cap0.title']), body)

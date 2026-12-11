@@ -258,3 +258,12 @@ h1.display em {
 .lang-hint a { color: var(--paper); text-decoration: underline; }
 .lang-hint button { border: 0; background: transparent; color: var(--paper); font-size: 22px; line-height: 1; cursor: pointer; min-width: 32px; min-height: 32px; }
 a.lang-btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+
+/* Guias: chamada para o app no fim do texto */
+.cta-box { max-width: 800px; margin: 0 auto 72px; padding: 26px 28px; border: 3px solid var(--ink); border-radius: var(--r1); background: var(--white); box-shadow: 8px 8px 0 rgba(38,38,38,0.18); font-family: var(--plain); font-size: 17px; line-height: 1.55; }
+.cta-box p { margin: 0 0 14px; }
+.cta-box-title { font-family: var(--hand); font-weight: 700; font-size: 24px; }
+.cta-box .store-badge { padding: 0; }
+.cta-box-more { margin: 12px 0 0 !important; }
+.doc .byline { color: var(--ink-3); font-size: 15px; }
+.doc .answer { padding: 14px 18px; border-left: 4px solid var(--accent); background: var(--white); }

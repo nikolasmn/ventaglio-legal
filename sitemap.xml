@@ -32,4 +32,14 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ventaglio.app/privacy-pt"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ventaglio.app/privacy"/>
   </url>
+  <url>
+    <loc>https://ventaglio.app/guias/beach-tennis-no-apple-watch/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ventaglio.app/guias/beach-tennis-no-apple-watch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ventaglio.app/en/guides/beach-tennis-on-apple-watch/"/>
+  </url>
+  <url>
+    <loc>https://ventaglio.app/en/guides/beach-tennis-on-apple-watch/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ventaglio.app/guias/beach-tennis-no-apple-watch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ventaglio.app/en/guides/beach-tennis-on-apple-watch/"/>
+  </url>
 </urlset>

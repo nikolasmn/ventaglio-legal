@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-{% assign pt = false %}{% if page.url contains '-pt' %}{% assign pt = true %}{% endif %}
+{% assign pt = false %}{% if page.lang == 'pt' or page.url contains '-pt' %}{% assign pt = true %}{% endif %}
 <html lang="{% if pt %}pt-BR{% else %}en{% endif %}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{{ page.title }} · Ventaglio</title>
-{% assign path = page.url | remove: '.html' %}{% if pt %}{% assign pt_path = path %}{% assign en_path = path | remove: '-pt' %}{% else %}{% assign en_path = path %}{% assign pt_path = path | append: '-pt' %}{% endif %}
+{% assign path = page.url | remove: '.html' %}{% if page.alt %}{% if pt %}{% assign pt_path = path %}{% assign en_path = page.alt %}{% else %}{% assign en_path = path %}{% assign pt_path = page.alt %}{% endif %}{% elsif pt %}{% assign pt_path = path %}{% assign en_path = path | remove: '-pt' %}{% else %}{% assign en_path = path %}{% assign pt_path = path | append: '-pt' %}{% endif %}
 <meta name="description" content="{{ page.description }}">
 <link rel="canonical" href="https://ventaglio.app{{ path }}">
 <link rel="alternate" hreflang="pt-BR" href="https://ventaglio.app{{ pt_path }}">
 <link rel="alternate" hreflang="en" href="https://ventaglio.app{{ en_path }}">
 <link rel="alternate" hreflang="x-default" href="https://ventaglio.app{{ en_path }}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{% if page.type == 'guide' %}article{% else %}website{% endif %}">
 <meta property="og:site_name" content="Ventaglio">
 <meta property="og:locale" content="{% if pt %}pt_BR{% else %}en_US{% endif %}">
 <meta property="og:url" content="https://ventaglio.app{{ path }}">
@@ -22,7 +22,10 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="apple-itunes-app" content="app-id=6784667665, affiliate-data=pt=129021189&amp;ct=smart-banner&amp;mt=8">
-<meta name="theme-color" content="#FAFAF6">
+{% if page.type == 'guide' %}<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": {{ page.title | jsonify }}, "description": {{ page.description | jsonify }}, "inLanguage": "{% if pt %}pt-BR{% else %}en{% endif %}", "datePublished": "{{ page.date | date: '%Y-%m-%d' }}", "dateModified": "{{ page.updated | default: page.date | date: '%Y-%m-%d' }}", "author": {"@type": "Person", "name": "Nikolas Mesquita do Nascimento"}, "publisher": {"@type": "Organization", "name": "Ventaglio", "logo": {"@type": "ImageObject", "url": "https://ventaglio.app/apple-touch-icon.png"}}, "image": "https://ventaglio.app/assets/og/og-{% if pt %}pt{% else %}en{% endif %}.jpg", "mainEntityOfPage": "https://ventaglio.app{{ path }}"}
+</script>
+{% endif %}<meta name="theme-color" content="#FAFAF6">
 <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">
 <link rel="icon" href="{{ '/favicon.png' | relative_url }}" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
@@ -48,6 +51,7 @@
 </header>
 <main class="doc">
 {{ content }}
+{% if page.cta %}{% include cta.html pt=pt %}{% endif %}
 </main>
 <footer class="footer">
   <div class="wrap footer-inner">
